@@ -4,7 +4,7 @@
 
 I'm finishing an **M.S. in Data Science at Columbia University (Dec 2026)** and I'm looking for **full-time AI Engineer, Machine Learning, and Data** roles.
 
-Most recently I worked as an **AI Engineer at L'Oréal**, where I designed a hybrid RAG + Text-to-SQL system over 533 processed contract files. It routes each natural-language legal question to clause-level retrieval or to validated SQL, and uses input validation and source-coverage checks to prevent unsupported counts. On an evaluation of 143 contract questions, the hybrid system reached an **88.1/100 mean answer score**, 4.9 points above standalone retrieval.
+Most recently I worked as an **AI Engineer at L'Oréal**, where I designed a hybrid RAG + Text-to-SQL system over 533 processed contract files. It routes each natural-language legal question to clause-level retrieval or to validated SQL, and uses input validation and source-coverage checks to prevent unsupported counts. On an evaluation of 143 contract questions, the hybrid system reached an **88.1/100 mean answer score**, 4.9 points above standalone retrieval. [Read the case study →](https://github.com/manasagnihotri/loreal-contract-qa-case-study)
 
 Before that, as an **AI/NLP Research Assistant in the Arinzeh Lab at Columbia University**, I built an NLP pipeline over 5,000+ biomedical papers, using BioBERT and spaCy to extract therapeutic targets and supporting evidence, then loaded the results into SQL for querying and heatmap analysis.
 
@@ -30,6 +30,10 @@ Before that, as an **AI/NLP Research Assistant in the Arinzeh Lab at Columbia Un
 ---
 
 ## Featured projects
+
+### ⚖️ [Agentic RAG and SQL for Contract Question Answering at L'Oréal](https://github.com/manasagnihotri/loreal-contract-qa-case-study)
+Case study of the hybrid architecture I designed as an AI Engineer at L'Oréal. An agent routes each natural-language legal question: clause and contractual-context questions go to Quality RAG (semantic + BM25 retrieval over BGE-small-en-v1.5 embeddings), and supported counts go to prewritten SQL over DuckDB after argument and data-coverage checks. On 143 contract questions, the hybrid scored 88.1/100, compared with 83.2 for Quality RAG alone. The implementation lives in L'Oréal's environment; this repository documents the design and evaluation.
+`RAG` `Text-to-SQL` `DuckDB` `Agentic routing` `LLM evaluation`
 
 ### 🐇 [Rabbit Hole Ramp](https://github.com/manasagnihotri/Rabbit-Hole-Ramp)
 Chrome extension (Manifest V3) with a FastAPI backend that detects when you drift from work tabs to distracting sites, snapshots your open work tabs, and uses Claude to write a short "re-entry" summary of what you were doing and what to do next. One click restores the work session. Browsing data stays in `chrome.storage.local`.
