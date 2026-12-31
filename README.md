@@ -2,7 +2,7 @@
 
 **AI Engineer building retrieval, Text-to-SQL, and NLP systems, backed by cloud data engineering.**
 
-I'm finishing an **M.S. in Data Science at Columbia University (Dec 2026)** and I'm looking for **full-time AI Engineer, Machine Learning, and Data** roles.
+I graduated from Columbia University in December 2026 with an **M.S. in Data Science** and I'm looking for **full-time AI Engineer, Machine Learning, and Data** roles.
 
 Most recently I worked as an **AI Engineer at L'Oréal**, where I designed a hybrid RAG + Text-to-SQL system over 533 processed contract files. It routes each natural-language legal question to clause-level retrieval or to validated SQL, and uses input validation and source-coverage checks to prevent unsupported counts. On an evaluation of 143 contract questions, the hybrid system reached an **88.1/100 mean answer score**, 4.9 points above standalone retrieval. [Read the case study →](https://github.com/manasagnihotri/loreal-contract-qa-case-study)
 
